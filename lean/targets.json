@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010727-AA74-ExactFiveColourThresholdsAtOrdersTwentyTwoThroughTwentyFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "92523cd70f11718c9f5cfdfd5297f81e7e53982ed37fc6275cf82a8c4dc2a45b",
+      "source": {
+        "revision": "ac5eaf35a324dc6e51af78026180ee5520e55cad",
+        "path": "README.md",
+        "sha256": "7dd7901bb14c86f881882a388cff84776a1e7f8e1ca0a3a242a3f7582f0c71c4",
+        "authors": [
+          "The Formal Conjectures Authors"
+        ],
+        "locator": "Formal Conjectures, Erdős Problem 1011, lines 167–185, five_upper and five_small. Goedgebeur, Section 2.3, Table 2 and Theorem 7, with the corresponding House of Graphs graph6 files.",
+        "prior_credit": "The exact triple is stated by the Formal Conjectures authors. Jan Goedgebeur gives the complete enumerations and excludes six-chromatic triangle-free graphs at these orders. The edge maxima are obtained by counting edges in the catalogue."
+      },
+      "reading": {
+        "en": {
+          "statement": "The exact thresholds at these three orders are\n$$f_5(22)=73,\\qquad f_5(23)=81,\\qquad f_5(24)=89.$$\nThe corresponding maximum edge counts in the triangle-free class are $72$, $80$, and $88$.",
+          "title": "Exact triangle-forcing thresholds for chromatic number at least five at orders twenty-two through twenty-four",
+          "value": "Freeze the three exact thresholds together with the extremal meaning of each value."
+        },
+        "zh": {
+          "statement": "这三个阶数的精确阈值为\n$$f_5(22)=73,\\qquad f_5(23)=81,\\qquad f_5(24)=89.$$\n对应无三角形图类的最大边数分别是 $72$、$80$ 和 $88$。",
+          "title": "色数至少为五时二十二至二十四阶的精确三角形阈值",
+          "value": "同时固定三个阶数的精确阈值，并保留各值的极值含义。"
+        }
+      }
+    }
+  }
 }
